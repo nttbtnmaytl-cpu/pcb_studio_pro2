@@ -1,0 +1,46 @@
+[
+  {
+    "id": "res_tht",
+    "symbol": "R",
+    "name": "Resistor 1/4W",
+    "category": "Passives",
+    "footprint": "AXIAL-0.4",
+    "pinCount": 2,
+    "widthMm": 10.16,
+    "heightMm": 2.54,
+    "aliases": ["مقاومة", "ohm", "resistor"]
+  },
+  {
+    "id": "cap_elec",
+    "symbol": "C",
+    "name": "Electrolytic Capacitor",
+    "category": "Passives",
+    "footprint": "RADIAL-5MM",
+    "pinCount": 2,
+    "widthMm": 5.08,
+    "heightMm": 5.08,
+    "aliases": ["مكثف", "uf", "cap"]
+  },
+  {
+    "id": "led_5mm",
+    "symbol": "D",
+    "name": "LED 5mm",
+    "category": "Opto",
+    "footprint": "LED-5MM",
+    "pinCount": 2,
+    "widthMm": 5.08,
+    "heightMm": 5.08,
+    "aliases": ["ليد", "diode", "led"]
+  },
+  {
+    "id": "ic_555",
+    "symbol": "U",
+    "name": "NE555 Timer",
+    "category": "ICs",
+    "footprint": "DIP-8",
+    "pinCount": 8,
+    "widthMm": 10.16,
+    "heightMm": 7.62,
+    "aliases": ["555", "timer", "مؤقت"]
+  }
+]
